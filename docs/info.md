@@ -8,12 +8,12 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+ 
+Takes the 4 bit input values and converts it into a 7 segments display
 
 ## How to test
 
-Explain how to use your project
+Connect a 4 DIP to the ui_in[3:0] then change change switch positions
 
 ## External hardware
 
